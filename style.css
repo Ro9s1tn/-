@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: black;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.5s ease;
+    color: inherit;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+/*------
+header
+-----------*/
+
+
+.logo {
+    width: 180px;
+    display: block;
+}
+
+header {
+    width:100%;
+    padding: 10px 30px;
+    background-color: #fff;
+    position: relative;
+    z-index: 300;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-right ul {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.header-right a {
+    display: block;
+    text-align: center;
+}
+
+.header-right a span {
+    display: block;
+}
+
+.header-right a span:first-child {
+    font-size: 11px;
+    font-weight: bold
+}
+.header-right a span:last-child {
+    font-size: 10px;
+}
+
+.btn {
+    display:inline-block;
+    background-color: darkorange;
+    color: #fff;
+    border-radius: 9999px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.counseling {
+    padding: 14px 22px;
+    font-size: 12px;
+}
+
+/*---------
+ハンバーガー
+-------------*/
+.humburger {
+    display: none;
+    background: transparent;
+    border: none;
+    corsor: pointer;
+    width: 30px;
+    padding: 0;
+}
+
+.humburger span {
+    display: block;
+    height: 2px;
+    background-color: #999;
+    margin-bottom: 6px;
+    border-radius: 9999px;
+    transition: all 0.3s ease;
+}
+
+.humburger span:last-child {
+    margin-bottom: 0;
+}
+
+
+/*--
+first view
+-----*/
+
+.top-wrapper {
+    background-image: url(https://camp.potepan.com/wp-content/themes/potepancamp/assets/images/home/first-view/whole-visual.webp);
+    background-size: cover;
+    background-position: center top;
+    width: 100%;
+    min-height: 600px;
+    background-repeat: no-repeat;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 300px 150px 0;
+}
+
+.hero-image {
+    display: none;
+}
+
+.hero-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 620px;
+}
+
+.title-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 10px;
+}
+
+.container h1 {
+    font-size: 35px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.btn-wrapper {
+    margin-bottom: 10px;
+}
+
+.counseling2 {
+    padding: 20px 90px;
+    font-size: 15px;
+    min-width: 300px;
+    text-align: center;    
+    display: inline-block;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.container p {
+    font-size: 12px;
+    line-height: 2;
+}
+
+.badge {
+    flex-shrink: 0;
+    display: block;
+    width: 170px;
+}
+
+/* タブレット */
+@media (max-width: 1024px) {
+  header {
+    padding: 16px 24px;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .humburger {
+    display: block;
+  }
+
+  .container {
+    padding: 90px 40px 60px;
+  }
+
+  .top-wrapper {
+    background-image: url("https://camp.potepan.com/wp-content/themes/potepancamp/assets/images/home/first-view/whole-visual.webp");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 720px;
+  }
+
+  .hero-image {
+    display: none;
+  }
+
+  .hero-top {
+    display: flex;
+    align-items: flex-start;
+    min-width: 0 auto;
+  }
+
+  .hero-text {
+    max-width: 470px;
+    margin-left: 0;
+  }
+
+  .badge {
+    width: 160px;
+    flex-shrink: 0;
+    margin: -30px 0 30px 0;
+  }
+
+  .title-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 10px;
+  }
+
+  .title-row h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    font-weight: 1000px;
+  }
+
+  .btn-wrapper {
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+
+  .counseling2 {
+    padding: 16px 36px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .container p {
+    font-size: 10px;
+    line-height: 1.7;
+    max-width: 320px;
+  }
+}
+/* =========================
+   mobile
+========================= */
+@media (max-width: 767px) {
+  header {
+    padding: 14px 20px;
+  }
+
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    width: 160px;
+  }
+
+  .top-wrapper {
+    background-image: none;
+    min-height: auto;
+  }
+
+  .container {
+    padding: 0 20px 40px;
+  }
+
+  .hero-image {
+    display: block;
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .hero-top {
+    display: block;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .badge {
+    width: 100px;
+    margin: -10px 0 8px 10px;
+    flex-shrink: 0;
+    display: block;
+    float: right;
+  }
+
+  .container h1 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+  }
+
+  .btn-wrapper {
+    margin-bottom: 20px;
+  }
+
+  .counseling2 {
+    display: block;
+    width: 100%;
+    padding: 20px 20px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .container p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+}
+
+
+
